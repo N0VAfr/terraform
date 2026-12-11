@@ -4,6 +4,9 @@ metadata:
   name: gillet-alb
   annotations:
     github.com/project-slug: N0VAfr/terraform
+  links:
+    - url: http://web-api-alb-public-1848099777.us-east-1.elb.amazonaws.com
+      title: site web
 spec:
   type: other
   lifecycle: unknown
